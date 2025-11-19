@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .card {
+  width: 15rem;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+main .card div {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+main .card div img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: bottom;
+     object-position: bottom;
+  border-radius: 1rem;
+}
+main .card div #mainLove {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 4rem;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0) rotate(-60deg);
+  background-image: url(https://preview.colorkit.co/gradient/f9ce34-ee2a7b-6228d7.png?scale=0.25&static=true);
+  background-size: cover;
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  transition: all cubic-bezier(0.86, 0.97, 0.33, 1.83) 0.4s;
+}/*# sourceMappingURL=style.css.map */
